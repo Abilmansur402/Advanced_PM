@@ -1,12 +1,8 @@
-import Products from "./pages/Products";
+import "./App.css";
+import Home from "./pages/Home";
 
 function App() {
-  return (
-    <div>
-      <h1>WasteLess</h1>
-      <Products />
-    </div>
-  );
+  return <Home />;
 }
 
 export default App;
